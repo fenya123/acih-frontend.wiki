@@ -1,0 +1,1 @@
+- add build step to CI pipeline
